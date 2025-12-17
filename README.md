@@ -81,16 +81,28 @@ O sistema foi desenvolvido em Python utilizando **SQLModel** e **SQLite**, com u
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/your-username/library-management-system.git
+git clone https://github.com/kalitalima/library-management-system.git
 ```
 
-2. Instale as dependências:
+2. Crie e ative um ambiente virtual:
+```bash
+# cria o ambiente virtual
+python -m venv venv        
+
+# Ativa o ambiente no Windows
+venv\Scripts\activate
+
+# Ativa o ambiente no Mac/Linux
+source venv/bin/activate
+```
+
+3. Instale as dependências:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Inicialize o banco de dados SQLite:
+4. Inicialize o banco de dados SQLite:
 
 ```bash
 python models/models.py
@@ -266,15 +278,29 @@ The system was developed in Python using SQLModel and SQLite, following a simple
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/library-management-system.git
+git clone https://github.com/kalitalima/library-management-system.git
 ```
 
-2. Install the required dependencies:
+2. Create and activate a virtual environment:
+
+```bash
+# Creates the virtual environment
+python -m venv venv        
+
+# Activates the environment on Windows
+venv\Scripts\activate
+
+# Activates the environment on Mac/Linux
+source venv/bin/activate
+
+```
+
+3. Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
-3. Initialize the SQLite database:
+4. Initialize the SQLite database:
 
 ```bash
 python models/models.py
