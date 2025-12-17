@@ -1,0 +1,39 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Ambientes virtuais
+venv/
+env/
+.venv/
+
+# =========================
+# Banco de dados
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Arquivos de ambiente
+# =========================
+.env
+
+# =========================
+# Logs e arquivos temporários
+# =========================
+*.log
+*.tmp
+
+# =========================
+# IDEs / Editores
+# =========================
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
